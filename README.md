@@ -1,7 +1,7 @@
 EcoAssets
 ================
 
-This repository has been archived and is now read-only. All datasets from this project are available through the [CSIRO Data Access Portal](https://data.csiro.au/). 
+This repository has been archived and is now read-only. All datasets from this project are available through the [CSIRO Data Access Portal](https://data.csiro.au/search/keyword?q=ecoassets). 
 
 [EcoAssets](https://ecoassets.org.au) brings together environmental data
 collected from three national research infrastructures - the Atlas of
